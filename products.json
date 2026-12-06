@@ -1,0 +1,50 @@
+[
+  {
+    "code": "SH001",
+    "item_type": "shop",
+    "name": "coozy_tw 韓系日常女裝",
+    "category": "女裝服飾",
+    "badge": "蝦皮優選",
+    "followers": "20.2萬",
+    "rating": 5.0,
+    "style_note": "韓系簡約百搭針織與落地寬褲，版型修飾度極高",
+    "url": "https://shopee.tw/coozy_tw",
+    "post_ids": ["P001"]
+  },
+  {
+    "code": "SH002",
+    "item_type": "shop",
+    "name": "attention2015 自訂款女裝",
+    "category": "女裝服飾",
+    "badge": "蝦皮優選",
+    "followers": "38.8萬",
+    "rating": 5.0,
+    "style_note": "自訂款實拍質感穩定、小個子與日常穿搭超友善",
+    "url": "https://shopee.tw/attention2015",
+    "post_ids": ["P001"]
+  },
+  {
+    "code": "SH003",
+    "item_type": "shop",
+    "name": "CHING'S 平價百搭女裝",
+    "category": "女裝服飾",
+    "badge": "蝦皮優選",
+    "followers": "42.6萬",
+    "rating": 5.0,
+    "style_note": "罩衫、背心與基礎內搭色系超齊全，百元高 CP 值",
+    "url": "https://shopee.tw/chings777",
+    "post_ids": ["P001"]
+  },
+  {
+    "code": "SH004",
+    "item_type": "shop",
+    "name": "禾慕生活 HOOM 居家軟裝",
+    "category": "居家軟裝",
+    "badge": "蝦皮優選",
+    "followers": "9.1萬",
+    "rating": 5.0,
+    "style_note": "租屋族改造必逛，奶油風收納推車、地毯與桌面擺飾",
+    "url": "https://shopee.tw/",
+    "post_ids": ["P002"]
+  }
+]
