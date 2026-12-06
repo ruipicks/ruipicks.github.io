@@ -1,170 +1,240 @@
 [
   {
+    "code": "ITEM02",
+    "item_type": "product",
+    "name": "FANNIE 封神款低飽和暈染水洗牛仔落地寬褲",
+    "shop_name": "FANNIE | 煩泥",
+    "category": "女裝穿搭",
+    "badge": "5.0★ 已售1萬+",
+    "price_twd": 590,
+    "rating": 5.0,
+    "style_note": "梨形身材救星！高腰垂墜度超順不貼腿，4色都百搭",
+    "image": "https://z76121364-ui.github.io/picks/item02.jpg",
+    "url": "https://s.shopee.tw/1LhthgozCz",
+    "featured_today": true
+  },
+  {
+    "code": "ITEM01",
+    "item_type": "product",
+    "name": "隔日到貨 保暖厚磅口袋V領針織開衫外套",
+    "shop_name": "平價衣著",
+    "category": "女裝穿搭",
+    "badge": "5.0★ 已售9千+",
+    "price_twd": 300,
+    "rating": 5.0,
+    "style_note": "軟糯厚磅不刺膚，早晚溫差隨手披上超溫柔韓系",
+    "image": "https://z76121364-ui.github.io/picks/item01.jpg",
+    "url": "https://s.shopee.tw/3LSy5Kh0mc",
+    "featured_today": false
+  },
+  {
+    "code": "ITEM03",
+    "item_type": "product",
+    "name": "簡約大容量 A4 順滑拉鍊單肩通勤包",
+    "shop_name": "Umi 包你喜歡",
+    "category": "女裝穿搭",
+    "badge": "4.8★ 月銷破千",
+    "price_twd": 199,
+    "rating": 4.8,
+    "style_note": "不到兩百塊裝得下平板與折疊傘，上課上班耐操百搭",
+    "image": "https://z76121364-ui.github.io/picks/item03.jpg",
+    "url": "https://s.shopee.tw/7VIX31o7yf",
+    "featured_today": false
+  },
+  {
+    "code": "ITEM04",
+    "item_type": "product",
+    "name": "Black HAMMER 鈦芯涼不鏽鋼保溫保冰珍奶吸管杯 860ml",
+    "shop_name": "Black Hammer 官方直營",
+    "category": "生活小物",
+    "badge": "5.0★ 已售6千+",
+    "price_twd": 599,
+    "rating": 5.0,
+    "style_note": "內膽不留咖啡茶垢異味，粗吸管直接吸波霸超方便",
+    "image": "https://z76121364-ui.github.io/picks/item04.jpg",
+    "url": "https://s.shopee.tw/3g5oTzNtVz",
+    "featured_today": false
+  },
+  {
+    "code": "ITEM05",
+    "item_type": "product",
+    "name": "珊瑚絨回彈海綿強力吸水浴室防滑地墊",
+    "shop_name": "約翰家庭百貨",
+    "category": "生活小物",
+    "badge": "4.9★ 已售2萬+",
+    "price_twd": 99,
+    "rating": 4.9,
+    "style_note": "洗完澡踩上去秒乾像踩雲朵，底部防滑不亂跑",
+    "image": "https://z76121364-ui.github.io/picks/item05.jpg",
+    "url": "https://s.shopee.tw/8AYDqGXMsD",
+    "featured_today": false
+  },
+  {
     "code": "SH001",
     "item_type": "shop",
     "name": "Codibook 韓國女裝購物平台",
+    "shop_name": "",
     "category": "女裝服飾",
     "badge": "蝦皮商城",
-    "followers": "正韓直送",
+    "price_twd": 0,
     "rating": 4.9,
     "style_note": "集結 BEIDELLI、anyonemore 等韓國人氣品牌針織與寬褲",
+    "image": "",
     "url": "https://s.shopee.tw/8AYDXzp04H",
-    "post_ids": [
-      "P001"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH002",
     "item_type": "shop",
     "name": "taiwan.mix.tokyo 日系服飾官方商城",
+    "shop_name": "",
     "category": "女裝服飾",
     "badge": "蝦皮商城",
-    "followers": "日系直營",
+    "price_twd": 0,
     "rating": 5.0,
     "style_note": "日本專櫃同步都會優雅穿搭，版型剪裁質感極佳",
+    "image": "",
     "url": "https://s.shopee.tw/6L6ZMOFRZM",
-    "post_ids": [
-      "P001"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH003",
     "item_type": "shop",
     "name": "白鳥麗子 流行女鞋女裝旗艦店",
+    "shop_name": "",
     "category": "女裝服飾",
     "badge": "蝦皮商城",
-    "followers": "人氣商城",
+    "price_twd": 0,
     "rating": 4.9,
     "style_note": "氣質連身洋裝、針織上衣與超好走通勤樂福鞋一次湊齊",
+    "image": "",
     "url": "https://s.shopee.tw/8Krdjz0uez",
-    "post_ids": [
-      "P001"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH004",
     "item_type": "shop",
     "name": "iNio 衣著美學官方旗艦店",
+    "shop_name": "",
     "category": "女裝服飾",
     "badge": "蝦皮商城",
-    "followers": "原創設計",
+    "price_twd": 0,
     "rating": 4.9,
     "style_note": "專櫃級原創設計女裝，主打顯瘦修身剪裁與日常穿搭",
+    "image": "",
     "url": "https://s.shopee.tw/6q2pxJLEva",
-    "post_ids": [
-      "P001"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH005",
     "item_type": "shop",
     "name": "LeenaSui 親膚純棉＆中大尺碼女裝",
+    "shop_name": "",
     "category": "女裝服飾",
     "badge": "蝦皮商城",
-    "followers": "台灣賣家",
+    "price_twd": 0,
     "rating": 4.9,
     "style_note": "尺碼齊全不挑身形，主打親膚莫代爾上衣、罩杯背心與牛仔褲",
+    "image": "",
     "url": "https://s.shopee.tw/qlcoVvbdX",
-    "post_ids": [
-      "P001"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH006",
     "item_type": "shop",
     "name": "金安德森 KA 女裝官方商城",
+    "shop_name": "",
     "category": "女裝服飾",
     "badge": "蝦皮商城",
-    "followers": "品牌商城",
+    "price_twd": 0,
     "rating": 5.0,
     "style_note": "經典英倫格紋元素、雪紡襯衫與上班族氣質穿搭首選",
+    "image": "",
     "url": "https://s.shopee.tw/9V3b8R5Qt4",
-    "post_ids": [
-      "P001"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH007",
     "item_type": "shop",
     "name": "感物選品 BRUNO／IRIS 質感餐廚家電",
+    "shop_name": "",
     "category": "居家軟裝",
     "badge": "蝦皮商城",
-    "followers": "日系選物",
+    "price_twd": 0,
     "rating": 5.0,
     "style_note": "代理 BRUNO 電烤盤、IRIS 等日系高顏值租屋餐廚小家電",
+    "image": "",
     "url": "https://s.shopee.tw/3B9Xag1Mmp",
-    "post_ids": [
-      "P002"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH008",
     "item_type": "shop",
     "name": "格藍傢飾｜居家軟裝織品專賣店",
+    "shop_name": "",
     "category": "居家軟裝",
     "badge": "蝦皮商城",
-    "followers": "軟裝人氣店",
+    "price_twd": 0,
     "rating": 4.9,
     "style_note": "窗簾、沙發套、抱枕與地墊款式超多，百元改造房間氛圍",
+    "image": "",
     "url": "https://s.shopee.tw/50bBm2Ynj8",
-    "post_ids": [
-      "P002"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH009",
     "item_type": "shop",
     "name": "dayneeds 收納生活館",
+    "shop_name": "",
     "category": "居家軟裝",
     "badge": "蝦皮商城",
-    "followers": "收納專賣",
+    "price_twd": 0,
     "rating": 4.9,
     "style_note": "台灣專業收納層架、推車與衣櫥空間擴容整理神器",
+    "image": "",
     "url": "https://s.shopee.tw/40ieaHfsiu",
-    "post_ids": [
-      "P002"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH010",
     "item_type": "shop",
     "name": "H&R 安室家｜質感居家生活百貨",
+    "shop_name": "",
     "category": "居家軟裝",
     "badge": "蝦皮商城",
-    "followers": "生活選物",
+    "price_twd": 0,
     "rating": 4.9,
     "style_note": "浴室廚房免釘收納與日常清潔整理小物一站湊免運",
+    "image": "",
     "url": "https://s.shopee.tw/4VevBBdDId",
-    "post_ids": [
-      "P002"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH011",
     "item_type": "shop",
     "name": "LooCa 寢具床墊沙發墊官方旗艦店",
+    "shop_name": "",
     "category": "居家軟裝",
     "badge": "蝦皮商城",
-    "followers": "寢具商城",
+    "price_twd": 0,
     "rating": 4.9,
     "style_note": "租屋族折疊床墊、記憶枕、沙發墊與懶人和式椅高評價旗艦店",
+    "image": "",
     "url": "https://s.shopee.tw/8KrdkEh73a",
-    "post_ids": [
-      "P002"
-    ]
+    "featured_today": false
   },
   {
     "code": "SH012",
     "item_type": "shop",
     "name": "傾城國際生活收納館",
+    "shop_name": "",
     "category": "居家軟裝",
     "badge": "蝦皮商城",
-    "followers": "收納百貨",
+    "price_twd": 0,
     "rating": 4.9,
     "style_note": "換季衣物壓縮收納袋、旅行分裝包與桌面分類盒超齊全",
+    "image": "",
     "url": "https://s.shopee.tw/5qAIleHIsM",
-    "post_ids": [
-      "P002"
-    ]
+    "featured_today": false
   }
 ]
