@@ -174,6 +174,7 @@
         const priceHtml = isShop ? `<span class="price">${p.badge || "人氣好店"}</span>` : `<span class="price">$${Number(p.price_twd).toLocaleString()}</span>`;
         const tagText = p.featured_today ? `🔥 最新貼文同款｜${p.badge || ""}` : `#${p.code}｜${p.badge || p.category}`;
         const imgHtml = p.image ? `<img class="thumb" src="${p.image}" alt="" loading="lazy" />` : "";
+        const reviewLink = !isShop ? `<a style="font-size:0.8rem;color:#6e737d;margin-right:10px;" href="./review_${p.code.toLowerCase()}.html">看優缺點評價</a>` : "";
         return `
         <div class="item-card ${p.featured_today ? 'featured' : ''}">
           ${imgHtml}
@@ -183,7 +184,7 @@
             ${p.style_note ? `<div class="item-note">${p.style_note}</div>` : ""}
             <div class="item-bottom">
               ${priceHtml}
-              <a class="buy-btn" href="${p.url}" target="_blank" rel="noopener noreferrer">開蝦皮看實拍 ➔</a>
+              <div>${reviewLink}<a class="buy-btn" href="${p.url}" target="_blank" rel="noopener noreferrer">開蝦皮看實拍 ➔</a></div>
             </div>
           </div>
         </div>`;

@@ -9,7 +9,7 @@
     "price_twd": 590,
     "rating": 5.0,
     "style_note": "梨形身材救星！高腰垂墜度超順不貼腿，4色都百搭",
-    "image": "https://z76121364-ui.github.io/picks/item02.jpg",
+    "image": "./item02.jpg",
     "url": "https://s.shopee.tw/1LhthgozCz",
     "featured_today": true
   },
@@ -23,7 +23,7 @@
     "price_twd": 300,
     "rating": 5.0,
     "style_note": "軟糯厚磅不刺膚，早晚溫差隨手披上超溫柔韓系",
-    "image": "https://z76121364-ui.github.io/picks/item01.jpg",
+    "image": "./item01.jpg",
     "url": "https://s.shopee.tw/3LSy5Kh0mc",
     "featured_today": false
   },
@@ -37,7 +37,7 @@
     "price_twd": 199,
     "rating": 4.8,
     "style_note": "不到兩百塊裝得下平板與折疊傘，上課上班耐操百搭",
-    "image": "https://z76121364-ui.github.io/picks/item03.jpg",
+    "image": "./item03.jpg",
     "url": "https://s.shopee.tw/7VIX31o7yf",
     "featured_today": false
   },
@@ -51,7 +51,7 @@
     "price_twd": 599,
     "rating": 5.0,
     "style_note": "內膽不留咖啡茶垢異味，粗吸管直接吸波霸超方便",
-    "image": "https://z76121364-ui.github.io/picks/item04.jpg",
+    "image": "./item04.jpg",
     "url": "https://s.shopee.tw/3g5oTzNtVz",
     "featured_today": false
   },
@@ -65,7 +65,7 @@
     "price_twd": 99,
     "rating": 4.9,
     "style_note": "洗完澡踩上去秒乾像踩雲朵，底部防滑不亂跑",
-    "image": "https://z76121364-ui.github.io/picks/item05.jpg",
+    "image": "./item05.jpg",
     "url": "https://s.shopee.tw/8AYDqGXMsD",
     "featured_today": false
   },
