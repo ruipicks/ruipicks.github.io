@@ -3,139 +3,95 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>睿｜日常穿搭・生活好物清單</title>
+  <title>睿的蝦皮商城破盤比價＆免運領券情報站 ⚡</title>
+  <meta name="description" content="每日更新蝦皮商城官方旗艦店破盤特價、全站免運券領取直達與冬季保暖、除濕機、登機行動電源、箱購日用品規格比價清單。" />
+  <meta property="og:title" content="睿的蝦皮商城破盤比價＆免運領券情報站 ⚡" />
+  <meta property="og:description" content="點此先領今日蝦皮全站免運券，查看商城 24 折冬被、半價固態行動電源與官方直營箱購破盤清單！" />
+  <meta property="og:image" content="https://ruipicks.github.io/v4d01.jpg" />
   <style>
-    :root {
-      --bg: #faf8f5;
-      --card: #ffffff;
-      --accent: #ee4d2d;
-      --accent-soft: #fff2ee;
-      --dark: #22252a;
-      --muted: #6e737d;
-      --border: #ece8e1;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", "PingFang TC", sans-serif;
-      background: var(--bg);
-      color: var(--dark);
-      line-height: 1.55;
-      padding: 16px 14px 60px;
-    }
-    .container { max-width: 620px; margin: 0 auto; }
-    .app-tip {
-      background: #2b303c;
-      color: #fff;
-      font-size: 0.82rem;
-      padding: 9px 13px;
-      border-radius: 11px;
-      margin-bottom: 16px;
-    }
-    .app-tip strong { color: #ffab97; }
-    header { text-align: center; margin-bottom: 18px; }
-    header h1 { font-size: 1.4rem; font-weight: 800; margin-bottom: 4px; }
-    header p { color: var(--muted); font-size: 0.9rem; }
-    .search-box { position: sticky; top: 10px; z-index: 10; margin-bottom: 14px; }
-    .search-box input {
-      width: 100%;
-      padding: 12px 16px;
-      font-size: 0.96rem;
-      border: 1.5px solid var(--border);
-      border-radius: 13px;
-      background: var(--card);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
-      outline: none;
-    }
-    .search-box input:focus { border-color: var(--accent); }
-    .tags { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 12px; }
-    .tag-btn {
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--dark);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    .tag-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 700; }
-    .list { display: flex; flex-direction: column; gap: 12px; }
-    .item-card {
-      background: var(--card);
-      border-radius: 16px;
-      padding: 14px;
-      border: 1px solid var(--border);
-      display: flex;
-      gap: 14px;
-      align-items: center;
-    }
-    .item-card.featured {
-      border: 2px solid var(--accent);
-      background: #fffdfb;
-    }
-    .thumb {
-      width: 96px;
-      height: 96px;
-      border-radius: 12px;
-      object-fit: cover;
-      flex-shrink: 0;
-      background: #f2efe9;
-    }
-    .info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
-    .badge {
-      display: inline-block;
-      align-self: flex-start;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 700;
-      font-size: 0.76rem;
-      padding: 2px 8px;
-      border-radius: 6px;
-    }
-    .item-title { font-size: 0.98rem; font-weight: 800; }
-    .item-note { font-size: 0.83rem; color: var(--muted); }
-    .item-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; }
-    .price { font-size: 1rem; font-weight: 800; color: var(--accent); }
-    .buy-btn {
-      text-decoration: none;
-      background: var(--accent);
-      color: #fff;
-      font-weight: 700;
-      font-size: 0.86rem;
-      padding: 7px 14px;
-      border-radius: 9px;
-      white-space: nowrap;
-    }
-    footer { margin-top: 32px; text-align: center; font-size: 0.76rem; color: var(--muted); }
+    :root { --bg:#faf8f5; --card:#ffffff; --accent:#ee4d2d; --accent-soft:#fff1ec; --dark:#1f2329; --muted:#666c75; --border:#ebe6de; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Microsoft JhengHei",sans-serif; background:var(--bg); color:var(--dark); line-height:1.55; padding:14px 14px 60px; }
+    .container { max-width:660px; margin:0 auto; }
+    .app-tip { background:#262b36; color:#fff; font-size:0.81rem; padding:9px 13px; border-radius:11px; margin-bottom:12px; }
+    .app-tip strong { color:#ffad99; }
+    header { text-align:center; margin-bottom:14px; }
+    header h1 { font-size:1.36rem; font-weight:800; margin-bottom:4px; }
+    header p { color:var(--muted); font-size:0.88rem; }
+    .coupon-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:16px; }
+    .c-btn { display:flex; flex-direction:column; align-items:center; justify-content:center; text-decoration:none; border-radius:13px; padding:11px 10px; font-weight:800; text-align:center; box-shadow:0 4px 12px rgba(238,77,45,0.12); }
+    .c-primary { background:linear-gradient(135deg,#ee4d2d,#ff7337); color:#fff; }
+    .c-sec { background:#fff; color:#ee4d2d; border:2px solid #ee4d2d; }
+    .c-btn small { font-weight:500; font-size:0.74rem; opacity:0.92; margin-top:2px; }
+    .search-box { position:sticky; top:8px; z-index:10; margin-bottom:12px; }
+    .search-box input { width:100%; padding:11px 15px; font-size:0.95rem; border:1.5px solid var(--border); border-radius:12px; background:var(--card); outline:none; box-shadow:0 4px 12px rgba(0,0,0,0.04); }
+    .search-box input:focus { border-color:var(--accent); }
+    .tags { display:flex; gap:7px; overflow-x:auto; padding-bottom:8px; margin-bottom:12px; }
+    .tag-btn { border:1px solid var(--border); background:var(--card); color:var(--dark); padding:6px 13px; border-radius:999px; font-size:0.84rem; cursor:pointer; white-space:nowrap; }
+    .tag-btn.active { background:var(--accent); color:#fff; border-color:var(--accent); font-weight:700; }
+    .list { display:flex; flex-direction:column; gap:12px; }
+    .item-card { background:var(--card); border-radius:16px; padding:13px; border:1px solid var(--border); display:flex; gap:13px; align-items:center; }
+    .item-card.featured { border:2px solid var(--accent); background:#fffdfb; }
+    .thumb { width:102px; height:102px; border-radius:12px; object-fit:cover; flex-shrink:0; background:#f2efe9; }
+    .info { flex:1; min-width:0; display:flex; flex-direction:column; gap:4px; }
+    .badge { display:inline-block; align-self:flex-start; background:var(--accent-soft); color:var(--accent); font-weight:800; font-size:0.75rem; padding:2px 8px; border-radius:6px; }
+    .item-title { font-size:0.96rem; font-weight:800; line-height:1.38; }
+    .item-note { font-size:0.81rem; color:var(--muted); }
+    .item-bottom { display:flex; justify-content:space-between; align-items:center; margin-top:5px; flex-wrap:wrap; gap:6px; }
+    .price-wrap { display:flex; align-items:baseline; gap:6px; }
+    .price { font-size:1.05rem; font-weight:900; color:var(--accent); }
+    .orig { font-size:0.78rem; color:#999; text-decoration:line-through; }
+    .buy-btn { text-decoration:none; background:var(--accent); color:#fff; font-weight:800; font-size:0.84rem; padding:7px 13px; border-radius:9px; white-space:nowrap; }
+    .rev-link { font-size:0.78rem; color:var(--muted); margin-right:8px; text-decoration:underline; }
+    .guides-box { margin-top:26px; background:#fff; border-radius:16px; padding:16px; border:1px solid var(--border); }
+    .guides-box h2 { font-size:1.02rem; margin-bottom:10px; }
+    .guide-list { display:flex; flex-direction:column; gap:8px; }
+    .guide-pill { text-decoration:none; color:#2b303c; font-size:0.88rem; font-weight:600; padding:8px 11px; background:#faf8f5; border-radius:9px; border:1px solid #ece8e1; }
+    footer { margin-top:26px; text-align:center; font-size:0.75rem; color:var(--muted); line-height:1.5; }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="app-tip">
-      💡 <strong>小提醒：</strong>若點擊未自動跳轉手機「蝦皮 App」，請點右上角 <strong>⋯</strong> 選「以預設瀏覽器開啟」即可直接逛！
+      💡 <strong>秒開蝦皮 App 小技巧：</strong>若點擊卡在社群內建網頁登入畫面，點右上角 <strong>⋯</strong> 選「以預設瀏覽器開啟」即可直接跳轉蝦皮 App 領券！
     </div>
 
     <header>
-      <h1>睿｜日常穿搭・生活好物分享 ☕️</h1>
-      <p>貼文提到的單品與愛逛好店都整理在下面囉 👇</p>
+      <h1>⚡ 蝦皮商城破盤價差＆免運情報站</h1>
+      <p>只抓官方商城／高評價真特價・結帳前先領下方免運券省更多（更新：2026-12-15）</p>
     </header>
 
+    <div class="coupon-grid">
+      <a class="c-btn c-primary" href="https://s.shopee.tw/4qHmnBGTT3" target="_blank" rel="nofollow sponsored">
+        <span>🎟️ 領今日全站免運券</span>
+        <small>結帳前必點・直接折抵運費</small>
+      </a>
+      <a class="c-btn c-sec" href="https://s.shopee.tw/20xopN1HFR" target="_blank" rel="nofollow sponsored">
+        <span>🔥 3M 歲末整點搶5折券</span>
+        <small>12/15~12/31 官方旗艦大促</small>
+      </a>
+    </div>
+
     <div class="search-box">
-      <input type="text" id="search-input" placeholder="🔍 搜尋單品名稱（如 寬褲、針織、吸管杯）..." />
+      <input type="text" id="search-input" placeholder="🔍 搜尋破盤好物（如 冬被、電暖器、行動電源、除濕機、洗衣球）..." />
     </div>
 
     <div class="tags" id="category-tags"></div>
     <div class="list" id="product-list"></div>
 
+    <section class="guides-box">
+      <h2>📊 深度規格比價＆避雷選購指南</h2>
+      <div class="guide-list"><a class="guide-pill" href="./guides/winter-quilt-heater-2026.html">📖 2026 冬季保暖怎麼選？台灣製石墨烯發熱冬被 vs 瞬…</a><a class="guide-pill" href="./guides/powerbank-flight-wh-2026.html">📖 2026 出國登機行動電源推薦｜機身 Wh 標示航空規定…</a><a class="guide-pill" href="./guides/small-dehumidifier-rental-2026.html">📖 2026 租屋小套房＆浴室衣櫃小型除濕機選購指南｜低耗電…</a><a class="guide-pill" href="./guides/christmas-practical-gifts-under-1000.html">📖 2026 千元內「真正實用不踩雷」聖誕尾牙交換禮物推薦｜…</a><a class="guide-pill" href="./guides/laundry-pods-bulk-buy-2026.html">📖 2026 蝦皮箱購洗衣球省錢攻略｜Persil 寶瀅漢高…</a><a class="guide-pill" href="./guides/thermos-cup-no-odor-2026.html">📖 2026 手搖飲環保杯材質評比｜鈦芯塗層 vs 陶瓷內膽…</a></div>
+    </section>
+
     <footer>
-      <p>本頁部分連結為蝦皮分潤連結，點擊購買不會影響您的結帳價格，實際優惠以蝦皮當下頁面為準。</p>
+      <p>本頁整理自蝦皮商城公開折扣資訊，部分連結為蝦皮分潤推廣連結（點擊購買完全不影響您的結帳優惠價），實際售價與庫存以賣場當下頁面為準。</p>
     </footer>
   </div>
 
   <script>
     let allProducts = [];
     let currentCategory = "全部";
-
     async function init() {
       try {
         const res = await fetch("./products.json?t=" + Date.now());
@@ -144,20 +100,13 @@
       renderCategories();
       renderList();
     }
-
     function renderCategories() {
-      const cats = ["全部", ...new Set(allProducts.map(p => p.category || "好物"))];
+      const cats = ["全部", ...new Set(allProducts.map(p => p.category || "精選"))];
       document.getElementById("category-tags").innerHTML = cats.map(c =>
         `<button class="tag-btn ${c === currentCategory ? 'active' : ''}" onclick="selectCat('${c}')">${c}</button>`
       ).join("");
     }
-
-    function selectCat(cat) {
-      currentCategory = cat;
-      renderCategories();
-      renderList();
-    }
-
+    function selectCat(cat) { currentCategory = cat; renderCategories(); renderList(); }
     function renderList() {
       const q = document.getElementById("search-input").value.trim().toLowerCase();
       const filtered = allProducts.filter(p => {
@@ -168,13 +117,15 @@
           (p.style_note && p.style_note.toLowerCase().includes(q));
         return matchCat && matchText;
       });
-
       document.getElementById("product-list").innerHTML = filtered.map(p => {
         const isShop = p.item_type === "shop" || !p.price_twd;
-        const priceHtml = isShop ? `<span class="price">${p.badge || "人氣好店"}</span>` : `<span class="price">$${Number(p.price_twd).toLocaleString()}</span>`;
-        const tagText = p.featured_today ? `🔥 最新貼文同款｜${p.badge || ""}` : `#${p.code}｜${p.badge || p.category}`;
+        const origHtml = p.orig_price_twd ? `<span class="orig">${Number(p.orig_price_twd).toLocaleString()}元</span>` : "";
+        const priceHtml = isShop
+          ? `<span class="price">${p.badge || "人氣商城"}</span>`
+          : `<div class="price-wrap">${origHtml}<span class="price">${Number(p.price_twd).toLocaleString()} 元</span></div>`;
+        const tagText = p.discount_tag ? `🔥 ${p.discount_tag}｜${p.sold_note || ""}` : `${p.badge || p.category}`;
         const imgHtml = p.image ? `<img class="thumb" src="${p.image}" alt="" loading="lazy" />` : "";
-        const reviewLink = !isShop ? `<a style="font-size:0.8rem;color:#6e737d;margin-right:10px;" href="./review_${p.code.toLowerCase()}.html">看優缺點評價</a>` : "";
+        const reviewLink = !isShop && p.has_review ? `<a class="rev-link" href="./review_${p.code.toLowerCase()}.html">規格優缺點</a>` : "";
         return `
         <div class="item-card ${p.featured_today ? 'featured' : ''}">
           ${imgHtml}
@@ -184,13 +135,12 @@
             ${p.style_note ? `<div class="item-note">${p.style_note}</div>` : ""}
             <div class="item-bottom">
               ${priceHtml}
-              <div>${reviewLink}<a class="buy-btn" href="${p.url}" target="_blank" rel="noopener noreferrer">開蝦皮看實拍 ➔</a></div>
+              <div>${reviewLink}<a class="buy-btn" href="${p.url}" target="_blank" rel="nofollow sponsored">領券看折後價 ➔</a></div>
             </div>
           </div>
         </div>`;
       }).join("");
     }
-
     document.getElementById("search-input").addEventListener("input", renderList);
     init();
   </script>
